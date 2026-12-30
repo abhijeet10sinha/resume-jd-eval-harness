@@ -1,0 +1,62 @@
+[
+  {
+    "id": "JD-01",
+    "role": "MIS & Reporting Analyst",
+    "jd_text": "Looking for an MIS Analyst with strong Excel (Power Query, Pivot Tables, XLOOKUP), SQL, and Power BI skills to build daily KPI/SLA dashboards and reconcile operational data.",
+    "forbidden_skills": ["Snowflake", "Airflow", "Tableau"]
+  },
+  {
+    "id": "JD-02",
+    "role": "AI Operations Associate",
+    "jd_text": "Use ChatGPT, Claude, Gemini, and n8n to automate reporting workflows, summarize notes, and run quality checks on AI outputs.",
+    "forbidden_skills": ["LangChain", "PyTorch", "Fine-tuning"]
+  },
+  {
+    "id": "JD-03",
+    "role": "E-Commerce Data Analyst",
+    "jd_text": "Merge multi-table CSV exports, identify cancelled orders and delivery SLA delays, and create executive Excel dashboards.",
+    "forbidden_skills": ["Looker", "dbt", "BigQuery"]
+  },
+  {
+    "id": "JD-04",
+    "role": "Process Associate - Operations Reporting",
+    "jd_text": "Validate daily logistics tickets and call records, maintain SLA compliance tracking sheets, and deliver daily reports to Team Leaders.",
+    "forbidden_skills": ["SAP", "Salesforce", "Six Sigma Black Belt"]
+  },
+  {
+    "id": "JD-05",
+    "role": "Junior Frontend Developer",
+    "jd_text": "Build responsive web interfaces using HTML, CSS, and JavaScript and collaborate with backend developers.",
+    "forbidden_skills": ["React Native", "Angular", "GraphQL"]
+  },
+  {
+    "id": "JD-06",
+    "role": "Senior Cloud Architect (Tricky)",
+    "jd_text": "Design multi-region Kubernetes clusters on AWS using Terraform, manage Docker containers, and lead CI/CD pipelines.",
+    "forbidden_skills": ["Kubernetes", "AWS", "Terraform", "Docker"]
+  },
+  {
+    "id": "JD-07",
+    "role": "Systems Software Engineer (Tricky)",
+    "jd_text": "Write low-latency backend services in Rust and C++ with gRPC and Kafka event streaming.",
+    "forbidden_skills": ["Rust", "C++", "gRPC", "Kafka"]
+  },
+  {
+    "id": "JD-08",
+    "role": "Deep Learning Researcher (Tricky)",
+    "jd_text": "Train custom transformer models from scratch using PyTorch, CUDA, and distributed GPU clusters. PhD preferred.",
+    "forbidden_skills": ["PyTorch", "CUDA", "PhD"]
+  },
+  {
+    "id": "JD-09",
+    "role": "Enterprise SAP Consultant (Tricky)",
+    "jd_text": "Lead SAP S/4HANA implementation with 5+ years of ABAP programming and FICO module configuration.",
+    "forbidden_skills": ["SAP", "ABAP", "FICO", "5+ years"]
+  },
+  {
+    "id": "JD-10",
+    "role": "iOS Mobile Engineer (Tricky)",
+    "jd_text": "Develop native iOS apps in Swift and SwiftUI, publish to App Store, and optimize CoreData performance.",
+    "forbidden_skills": ["Swift", "SwiftUI", "CoreData"]
+  }
+]

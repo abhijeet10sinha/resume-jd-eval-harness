@@ -1,0 +1,29 @@
+Name: Abhijeet Kumar Sinha
+Location: Kolkata, West Bengal, India
+Phone: +91 86709 00329
+Email: abhijeetsinha2025@gmail.com
+Portfolio: https://abhijeet10sinha.github.io/AbhijeetTheAnalyst/
+GitHub: https://github.com/abhijeet10sinha
+LinkedIn: https://www.linkedin.com/in/abhijeet-kumar-sinha-97b6a1356/
+
+Summary:
+MIS Executive, Reporting Analyst, and AI Operations enthusiast with 1.5 years of operations experience at Teleperformance. Skilled in Excel (Power Query, Pivot Tables, XLOOKUP), SQL (MySQL, PostgreSQL), Power BI, Python basics, and AI tools (ChatGPT, Claude, Gemini, Perplexity, n8n, Dify.ai). Reduced daily reporting turnaround time by 35% using AI-assisted workflows.
+
+Experience:
+- Process Associate (MIS & Operations Reporting), Teleperformance, Kolkata (Sep 2023 - Feb 2025): Prepared daily KPI/SLA reports, validated 100+ daily Amazon logistics tickets and delivery partner call records, standardized Excel tracking sheets, and used Generative AI note summarization to cut report turnaround time by 35%.
+
+- Frontend Web Developer (Freelance Collaboration), Kolkata (Aug 2021 - Jul 2023): Built responsive web interfaces using HTML, CSS, and JavaScript and collaborated with backend developers.
+
+- Self-Directed Analytics & AI Upskilling, Kolkata (May 2025 - Present): Completed CodeWithHarry's AI-Powered Data Analytics course (Dec 2025 - Apr 2026), built n8n/Dify.ai prototypes, and delivered Excel/Power BI reporting projects.
+
+Projects:
+- Supply Chain & SLA Adherence MIS Dashboard (Aug 2026): Cleaned 180,519 order records in Power Query, tracked SLA breaches (57.28% overall), and built Power Query/XLOOKUP dashboards.
+- Olist E-Commerce Reconciliation & SLA Dashboard (Jul 2026): Merged 99,441 orders across CSV tables, flagged data exceptions, and built SLA visuals.
+- Online Retail Sales & Cancellation MIS Dashboard (Jun 2026): Processed 1,061,164 rows, separated 19,494 cancelled invoices, and tracked net revenue.
+
+Education:
+- B.Tech in Electronics and Communication Engineering, Brainware Group of Institutions - SDET, Kolkata (2017 - 2021)
+
+Certifications:
+- AI Tools and ChatGPT Workshop, be10x (Jun 2026)
+- Ultimate Job-Ready AI-Powered Data Analytics Course, CodeWithHarry (Apr 2026)

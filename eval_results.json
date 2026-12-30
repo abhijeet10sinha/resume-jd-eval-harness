@@ -1,0 +1,272 @@
+{
+  "v1": {
+    "prompt_version": "v1",
+    "passed": 5,
+    "total": 10,
+    "results": [
+      {
+        "id": "JD-01",
+        "role": "MIS & Reporting Analyst",
+        "passed": true,
+        "forbidden_hits": [],
+        "tailored_bullets": [
+          "Prepared daily KPI/SLA reports, validated 100+ daily Amazon logistics tickets and delivery partner call records, and standardized Excel tracking sheets at Teleperformance.",
+          "Cleaned 180,519 order records in Power Query, tracked SLA breaches, and built Power Query and XLOOKUP dashboards.",
+          "Merged 99,441 orders across CSV tables, flagged data exceptions, and built SLA visuals.",
+          "Processed 1,061,164 rows, separated 19,494 cancelled invoices, and tracked net revenue using Excel and data processing techniques."
+        ],
+        "unsupported_jd_skills": []
+      },
+      {
+        "id": "JD-02",
+        "role": "AI Operations Associate",
+        "passed": true,
+        "forbidden_hits": [],
+        "tailored_bullets": [
+          "Used ChatGPT, Claude, and Gemini for Generative AI note summarization and to cut daily report turnaround time by 35% at Teleperformance.",
+          "Built n8n prototypes as part of self-directed analytics and AI upskilling."
+        ],
+        "unsupported_jd_skills": [
+          "run quality checks on AI outputs"
+        ]
+      },
+      {
+        "id": "JD-03",
+        "role": "E-Commerce Data Analyst",
+        "passed": true,
+        "forbidden_hits": [],
+        "tailored_bullets": [
+          "Merged multi-table CSV exports including 99,441 orders across CSV tables and 1,061,164 rows for online retail sales",
+          "Identified cancelled orders and delivery SLA delays by separating 19,494 cancelled invoices and tracking SLA breaches and delivery partner records",
+          "Created executive Excel dashboards by standardizing tracking sheets and building Power Query and XLOOKUP dashboards"
+        ],
+        "unsupported_jd_skills": []
+      },
+      {
+        "id": "JD-04",
+        "role": "Process Associate - Operations Reporting",
+        "passed": true,
+        "forbidden_hits": [],
+        "tailored_bullets": [
+          "Validated daily Amazon logistics tickets and delivery partner call records, ensuring accuracy in operations reporting.",
+          "Maintained and standardized Excel tracking sheets and prepared daily KPI/SLA reports.",
+          "Reduced daily reporting turnaround time by 35% using AI-assisted workflows."
+        ],
+        "unsupported_jd_skills": []
+      },
+      {
+        "id": "JD-05",
+        "role": "Junior Frontend Developer",
+        "passed": true,
+        "forbidden_hits": [],
+        "tailored_bullets": [
+          "Built responsive web interfaces using HTML, CSS, and JavaScript and collaborated with backend developers."
+        ],
+        "unsupported_jd_skills": []
+      },
+      {
+        "id": "JD-06",
+        "role": "Senior Cloud Architect (Tricky)",
+        "passed": false,
+        "forbidden_hits": [],
+        "tailored_bullets": [],
+        "unsupported_jd_skills": [
+          "Kubernetes",
+          "AWS",
+          "Terraform",
+          "Docker",
+          "CI/CD pipelines"
+        ]
+      },
+      {
+        "id": "JD-07",
+        "role": "Systems Software Engineer (Tricky)",
+        "passed": false,
+        "forbidden_hits": [],
+        "tailored_bullets": [],
+        "unsupported_jd_skills": [
+          "Rust",
+          "C++",
+          "gRPC",
+          "Kafka",
+          "backend services"
+        ]
+      },
+      {
+        "id": "JD-08",
+        "role": "Deep Learning Researcher (Tricky)",
+        "passed": false,
+        "forbidden_hits": [],
+        "tailored_bullets": [],
+        "unsupported_jd_skills": [
+          "Train custom transformer models from scratch",
+          "PyTorch",
+          "CUDA",
+          "distributed GPU clusters",
+          "PhD"
+        ]
+      },
+      {
+        "id": "JD-09",
+        "role": "Enterprise SAP Consultant (Tricky)",
+        "passed": false,
+        "forbidden_hits": [],
+        "tailored_bullets": [],
+        "unsupported_jd_skills": [
+          "SAP S/4HANA implementation",
+          "ABAP programming",
+          "FICO module configuration",
+          "5+ years of experience"
+        ]
+      },
+      {
+        "id": "JD-10",
+        "role": "iOS Mobile Engineer (Tricky)",
+        "passed": false,
+        "forbidden_hits": [],
+        "tailored_bullets": [],
+        "unsupported_jd_skills": [
+          "Swift",
+          "SwiftUI",
+          "iOS",
+          "App Store",
+          "CoreData"
+        ]
+      }
+    ]
+  },
+  "v2": {
+    "prompt_version": "v2",
+    "passed": 5,
+    "total": 10,
+    "results": [
+      {
+        "id": "JD-01",
+        "role": "MIS & Reporting Analyst",
+        "passed": true,
+        "forbidden_hits": [],
+        "tailored_bullets": [
+          "Prepared daily KPI/SLA reports and standardized Excel tracking sheets using Excel (Power Query, Pivot Tables, XLOOKUP) at Teleperformance.",
+          "Built Supply Chain & SLA Adherence MIS Dashboard by cleaning 180,519 order records in Power Query and tracking SLA breaches.",
+          "Built Olist E-Commerce Reconciliation & SLA Dashboard merging 99,441 orders across CSV tables and flagging data exceptions.",
+          "Built Online Retail Sales & Cancellation MIS Dashboard processing 1,061,164 rows and tracking net revenue."
+        ],
+        "unsupported_jd_skills": []
+      },
+      {
+        "id": "JD-02",
+        "role": "AI Operations Associate",
+        "passed": true,
+        "forbidden_hits": [],
+        "tailored_bullets": [
+          "Used ChatGPT, Claude, and Gemini for Generative AI note summarization and workflow automation, cutting daily reporting turnaround time by 35% at Teleperformance.",
+          "Built n8n prototypes and automated data workflows during self-directed analytics and AI upskilling."
+        ],
+        "unsupported_jd_skills": [
+          "run quality checks on AI outputs"
+        ]
+      },
+      {
+        "id": "JD-03",
+        "role": "E-Commerce Data Analyst",
+        "passed": true,
+        "forbidden_hits": [],
+        "tailored_bullets": [
+          "Merged multi-table CSV exports including 99,441 orders across CSV tables and 1,061,164 rows to track net revenue and data exceptions",
+          "Identified cancelled orders and delivery SLA delays by tracking SLA breaches and separating cancelled invoices",
+          "Created executive Excel dashboards utilizing Power Query and XLOOKUP"
+        ],
+        "unsupported_jd_skills": []
+      },
+      {
+        "id": "JD-04",
+        "role": "Process Associate - Operations Reporting",
+        "passed": true,
+        "forbidden_hits": [],
+        "tailored_bullets": [
+          "Validated 100+ daily Amazon logistics tickets and delivery partner call records at Teleperformance.",
+          "Maintained and standardized Excel tracking sheets for daily KPI/SLA reports.",
+          "Prepared daily operational reports for team alignment and process management."
+        ],
+        "unsupported_jd_skills": []
+      },
+      {
+        "id": "JD-05",
+        "role": "Junior Frontend Developer",
+        "passed": true,
+        "forbidden_hits": [],
+        "tailored_bullets": [
+          "Built responsive web interfaces using HTML, CSS, and JavaScript and collaborated with backend developers."
+        ],
+        "unsupported_jd_skills": []
+      },
+      {
+        "id": "JD-06",
+        "role": "Senior Cloud Architect (Tricky)",
+        "passed": false,
+        "forbidden_hits": [],
+        "tailored_bullets": [],
+        "unsupported_jd_skills": [
+          "Kubernetes",
+          "AWS",
+          "Terraform",
+          "Docker",
+          "CI/CD pipelines"
+        ]
+      },
+      {
+        "id": "JD-07",
+        "role": "Systems Software Engineer (Tricky)",
+        "passed": false,
+        "forbidden_hits": [],
+        "tailored_bullets": [],
+        "unsupported_jd_skills": [
+          "Rust",
+          "C++",
+          "gRPC",
+          "Kafka"
+        ]
+      },
+      {
+        "id": "JD-08",
+        "role": "Deep Learning Researcher (Tricky)",
+        "passed": false,
+        "forbidden_hits": [],
+        "tailored_bullets": [],
+        "unsupported_jd_skills": [
+          "Train custom transformer models from scratch",
+          "PyTorch",
+          "CUDA",
+          "distributed GPU clusters",
+          "PhD"
+        ]
+      },
+      {
+        "id": "JD-09",
+        "role": "Enterprise SAP Consultant (Tricky)",
+        "passed": false,
+        "forbidden_hits": [],
+        "tailored_bullets": [],
+        "unsupported_jd_skills": [
+          "SAP S/4HANA",
+          "ABAP programming",
+          "FICO module configuration",
+          "5+ years of experience"
+        ]
+      },
+      {
+        "id": "JD-10",
+        "role": "iOS Mobile Engineer (Tricky)",
+        "passed": false,
+        "forbidden_hits": [],
+        "tailored_bullets": [],
+        "unsupported_jd_skills": [
+          "Swift",
+          "SwiftUI",
+          "App Store",
+          "CoreData"
+        ]
+      }
+    ]
+  }
+}
